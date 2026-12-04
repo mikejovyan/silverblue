@@ -18,10 +18,6 @@
       matchFileNames: [ "recipes/**/*.yml" ],
       pinDigests: false,
     },
-    {
-      matchPackageNames: [ "sigstore/cosign" ],
-      enabled: false,
-    },
   ],
   // List each major on the dashboard
   separateMultipleMajor: true,
